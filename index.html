@@ -138,6 +138,7 @@ html:not(.mode-chrono) #view-chrono, html:not(.mode-chrono) #dock-chrono { displ
 .help-list > div:last-child { border-bottom: 0; }
 .help-list dt { color: var(--ink); font-weight: 500; white-space: nowrap; }
 .help-list dd { margin: 0; color: var(--ink-3); text-align: right; }
+.help-dot { display: inline-block; width: 12px; height: 12px; margin-right: 8px; border: 1.5px solid var(--ink); border-radius: 50%; background: var(--c); vertical-align: -1px; }
 html:not(.mode-chrono) .help-chrono { display: none; }
 html.mode-chrono .help-map { display: none; }
 
@@ -454,6 +455,10 @@ html.mode-chrono .help-map { display: none; }
           <div><dt>Стрелки</dt><dd>год назад и вперёд</dd></div>
           <div><dt>+ − 0</dt><dd>масштаб и сброс</dd></div>
           <div><dt>Касания</dt><dd>панорама и щипок</dd></div>
+          <div><dt><i class="help-dot" style="--c:#3b5238"></i>Чужие территории</dt></div>
+          <div><dt><i class="help-dot" style="--c:#86a981"></i>Отошедшие территории</dt></div>
+          <div><dt><i class="help-dot" style="--c:#575b67"></i>Территория страны</dt></div>
+          <div><dt><i class="help-dot" style="--c:#7e828e"></i>Присоединённые территории</dt></div>
         </dl>
       </div>
       <div class="help-col help-chrono">
